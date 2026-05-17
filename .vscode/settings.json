@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "array": "c",
+        "functional": "c",
+        "random": "c",
+        "format": "c",
+        "istream": "c",
+        "new": "c",
+        "ostream": "c",
+        "span": "c",
+        "streambuf": "c",
+        "text_encoding": "c",
+        "type_traits": "c",
+        "stdio.h": "c"
+    }
+}
